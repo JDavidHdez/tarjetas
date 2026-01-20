@@ -322,17 +322,7 @@
 </head>
 <body>
     <div class="container">
-        <header>
-            <h1>💳 Control de Tarjetas</h1>
-            <p>Gestiona tus gastos y pagos de forma simple</p>
-            <div class="btn-group" style="margin-top: 16px;">
-                <button class="btn btn-success" onclick="abrirModal('modalTarjeta')">+ Nueva Tarjeta</button>
-                <button class="btn btn-secondary btn-sm" onclick="exportarDatos()">📥 Exportar</button>
-                <button class="btn btn-secondary btn-sm" onclick="document.getElementById('fileImport').click()">📤 Importar</button>
-                <input type="file" id="fileImport" style="display:none" accept=".json" onchange="importarDatos(event)">
-            </div>
-        </header>
-
+    
         <!-- Resumen General -->
         <div class="card">
             <h2>Resumen General</h2>
@@ -384,6 +374,17 @@
             </div>
         </div>
     </div>
+
+    <header>
+        <h1>💳 Control de Tarjetas</h1>
+        <p>Gestiona tus gastos y pagos de forma simple</p>
+        <div class="btn-group" style="margin-top: 16px;">
+            <button class="btn btn-success" onclick="abrirModal('modalTarjeta')">+ Nueva Tarjeta</button>
+            <button class="btn btn-secondary btn-sm" onclick="exportarDatos()">📥 Exportar</button>
+            <button class="btn btn-secondary btn-sm" onclick="document.getElementById('fileImport').click()">📤 Importar</button>
+            <input type="file" id="fileImport" style="display:none" accept=".json" onchange="importarDatos(event)">
+        </div>
+    </header>
 
     <!-- Modal Nueva Tarjeta -->
     <div id="modalTarjeta" class="modal">
